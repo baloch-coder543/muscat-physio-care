@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muscat Physio Care | Luxury Physiotherapy & Rehabilitation Oman</title>
+    <meta name="description" content="Experience world-class personalized physical therapy, sports injury rehabilitation, and advanced recovery care in Muscat, Oman.">
+    
+    <!-- Open Graph / Meta Tags -->
+    <meta property="og:title" content="Muscat Physio Care | Premium Rehabilitation">
+    <meta property="og:description" content="World-class physiotherapy and personalized treatment plans in Muscat, Oman.">
+    <meta property="og:type" content="website">
+    
+    <!-- Tailwind CSS & Google Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        luxuryNavy: '#0A1128',
+                        luxuryBlue: '#1C2541',
+                        luxuryEmerald: '#0B6623',
+                        luxuryGold: '#D4AF37',
+                        luxuryMutedGold: '#AA7C11',
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-nav {
+            background: rgba(10, 17, 40, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-card-light {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(11, 102, 35, 0.1);
+        }
+        .hero-slide {
+            transition: opacity 1s ease-in-out, transform 1.2s ease-in-out;
+        }
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA7C11 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Hide scrollbar */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Smooth Cinematic Entrance States */
+        .reveal-element {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-element.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* 3D Perspective Card Essentials */
+        .tilt-card-container {
+            perspective: 1000px;
+        }
+        .tilt-card-inner {
+            transition: transform 0.15s ease-out;
+            transform-style: preserve-3d;
+        }
+    </style>
+</head>
+<body class="bg-[#FAF9F6] text-luxuryNavy font-sans antialiased selection:bg-luxuryEmerald selection:text-white">
+
+    <!-- Page Loader -->
+    <div id="page-loader" class="fixed inset-0 z-[100] bg-luxuryNavy flex flex-col items-center justify-center transition-opacity duration-700">
+        <div class="relative w-24 h-24 mb-4">
+            <div class="absolute inset-0 border-4 border-luxuryGold/20 rounded-full"></div>
+            <div class="absolute inset-0 border-4 border-t-luxuryEmerald rounded-full animate-spin"></div>
+        </div>
+        <p class="font-serif italic text-xl text-white tracking-widest animate-pulse">MUSCAT PHYSIO CARE</p>
+    </div>
+
+    <!-- Top Premium Badge Only -->
+    <div class="bg-luxuryGold text-luxuryNavy text-xs font-semibold tracking-wider text-center py-2 px-4 fixed top-0 left-0 right-0 z-[60] flex justify-center items-center gap-2 shadow-md">
+        <i class="fa-solid fa-circle-info animate-pulse"></i>
+        <span>Demo Website – Placeholder Branding for Presentation Only</span>
+    </div>
+
+    <!-- Sticky Transparent Navbar -->
+    <nav class="fixed top-8 left-0 right-0 z-50 transition-all duration-300 mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="glass-nav rounded-full px-6 py-4 flex items-center justify-between border border-white/10 shadow-2xl">
+            <!-- Brand Logo -->
+            <a href="#" class="flex flex-col">
+                <span class="font-serif text-xl lg:text-2xl font-bold tracking-widest text-white leading-none">MUSCAT</span>
+                <span class="text-[9px] font-semibold tracking-[0.35em] text-luxuryGold uppercase leading-tight">Physio Care</span>
+            </a>
+
+            <!-- Desktop Links -->
+            <div class="hidden lg:flex items-center gap-8 text-sm font-medium tracking-wide text-gray-200">
+                <a href="#home" class="hover:text-luxuryGold transition-colors">Home</a>
+                <a href="#about" class="hover:text-luxuryGold transition-colors">About</a>
+                <a href="#treatments" class="hover:text-luxuryGold transition-colors">Treatments</a>
+                <a href="#specialists" class="hover:text-luxuryGold transition-colors">Our Specialists</a>
+                <a href="#process" class="hover:text-luxuryGold transition-colors">Process</a>
+                <a href="#faq" class="hover:text-luxuryGold transition-colors">FAQs</a>
+                <a href="#contact" class="hover:text-luxuryGold transition-colors">Contact</a>
+            </div>
+
+            <!-- Action Button -->
+            <div class="hidden sm:flex items-center gap-4">
+                <a href="#appointment" class="bg-gradient-to-r from-luxuryGold to-luxuryMutedGold text-luxuryNavy text-xs font-bold uppercase tracking-wider px-6 py-3 rounded-full hover:scale-105 transition-transform shadow-lg">
+                    Book Appointment
+                </a>
+            </div>
+
+            <!-- Mobile Menu Trigger -->
+            <button id="mobile-menu-btn" class="lg:hidden text-white focus:outline-none" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars-staggered text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Navigation -->
+        <div id="mobile-drawer" class="hidden lg:hidden mt-3 bg-luxuryNavy/95 border border-white/10 rounded-3xl p-6 shadow-2xl flex flex-col gap-4 text-center animate-fadeIn">
+            <a href="#home" class="text-white py-2 border-b border-white/5 hover:text-luxuryGold">Home</a>
+            <a href="#about" class="text-white py-2 border-b border-white/5 hover:text-luxuryGold">About</a>
+            <a href="#treatments" class="text-white py-2 border-b border-white/5 hover:text-luxuryGold">Treatments</a>
+            <a href="#specialists" class="text-white py-2 border-b border-white/5 hover:text-luxuryGold">Our Specialists</a>
+            <a href="#process" class="text-white py-2 border-b border-white/5 hover:text-luxuryGold">Process</a>
+            <a href="#faq" class="text-white py-2 border-b border-white/5 hover:text-luxuryGold">FAQs</a>
+            <a href="#contact" class="text-white py-2 hover:text-luxuryGold">Contact</a>
+            <a href="#appointment" class="bg-luxuryGold text-luxuryNavy text-xs font-bold uppercase tracking-wider py-3 rounded-full mt-2">Book Appointment</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section Canvas -->
+    <section id="home" class="relative h-screen overflow-hidden bg-luxuryNavy">
+        <!-- Slide Container 1 -->
+        <div class="hero-slide absolute inset-0 opacity-100 scale-100 z-10 flex items-center justify-center" data-slide="1">
+            <div class="absolute inset-0 bg-cover bg-center opacity-40 mix-blend-luminosity" style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=2070');"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-luxuryNavy via-transparent to-luxuryNavy/80"></div>
+            <div class="relative max-w-5xl mx-auto px-6 text-center text-white z-20 space-y-6 mt-16">
+                <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl tracking-tight leading-none">
+                    Restore Movement.<br><span class="italic text-gradient-gold font-normal">Relieve Pain.</span> Live Better.
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto font-light tracking-wide">
+                    Premium Physiotherapy & Rehabilitation Center in Muscat. Engineered for high-performance recovery.
+                </p>
+                <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#appointment" class="w-full sm:w-auto bg-luxuryEmerald hover:bg-luxuryEmerald/90 text-white px-8 py-4 rounded-full font-semibold tracking-wide shadow-xl transition-all hover:-translate-y-0.5">Book Appointment</a>
+                    <a href="https://wa.me/96876440831" target="_blank" class="w-full sm:w-auto border border-white/30 hover:border-white text-white px-8 py-4 rounded-full font-semibold tracking-wide transition-all bg-white/5 flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Direct
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide Container 2 -->
+        <div class="hero-slide absolute inset-0 opacity-0 scale-105 z-0 flex items-center justify-center" data-slide="2">
+            <div class="absolute inset-0 bg-cover bg-center opacity-40 mix-blend-luminosity" style="background-image: url('https://images.unsplash.com/photo-1598387181032-a3103a2db5b3?auto=format&fit=crop&q=80&w=2076');"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-luxuryNavy via-transparent to-luxuryNavy/80"></div>
+            <div class="relative max-w-5xl mx-auto px-6 text-center text-white z-20 space-y-6 mt-16">
+                <h2 class="font-serif text-5xl md:text-7xl lg:text-8xl tracking-tight leading-none">
+                    Advanced Treatment.<br><span class="italic text-gradient-gold font-normal">Personalized</span> Recovery.
+                </h2>
+                <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto font-light tracking-wide">
+                    Modern clinical equipment, bespoke treatment architectures, and expert evidence-based care paradigms.
+                </p>
+                <div class="pt-4">
+                    <a href="#treatments" class="bg-gradient-to-r from-luxuryGold to-luxuryMutedGold text-luxuryNavy px-8 py-4 rounded-full font-bold tracking-wide shadow-xl transition-transform hover:scale-105 inline-block">Explore Our Therapies</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide Container 3 -->
+        <div class="hero-slide absolute inset-0 opacity-0 scale-105 z-0 flex items-center justify-center" data-slide="3">
+            <div class="absolute inset-0 bg-cover bg-center opacity-40 mix-blend-luminosity" style="background-image: url('https://images.unsplash.com/photo-1519824141125-994e37c7a013?auto=format&fit=crop&q=80&w=2070');"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-luxuryNavy via-transparent to-luxuryNavy/80"></div>
+            <div class="relative max-w-5xl mx-auto px-6 text-center text-white z-20 space-y-6 mt-16">
+                <h2 class="font-serif text-5xl md:text-7xl lg:text-8xl tracking-tight leading-none">
+                    Helping You Return<br>To The <span class="italic text-gradient-gold font-normal">Life You Love.</span>
+                </h2>
+                <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto font-light tracking-wide">
+                    An ultra-exclusive rehabilitation experience tailored precisely for your individual physical journey.
+                </p>
+                <div class="pt-4">
+                    <a href="#appointment" class="bg-white text-luxuryNavy px-8 py-4 rounded-full font-bold tracking-wide shadow-xl transition-transform hover:scale-105 inline-block">Secure Executive Care</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide Controls Indicator -->
+        <div class="absolute bottom-10 left-0 right-0 z-30 flex justify-center items-center gap-3">
+            <button class="w-12 h-1 bg-white" id="indicator-1" onclick="goToSlide(1)"></button>
+            <button class="w-12 h-1 bg-white/40" id="indicator-2" onclick="goToSlide(2)"></button>
+            <button class="w-12 h-1 bg-white/40" id="indicator-3" onclick="goToSlide(3)"></button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 lg:py-32 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+                <!-- Left Narrative Context -->
+                <div class="lg:col-span-5 space-y-6 reveal-element">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold tracking-[0.25em] text-luxuryEmerald uppercase">
+                        <span class="w-8 h-[1px] bg-luxuryEmerald"></span> Premier Rehabilitation
+                    </div>
+                    <h2 class="font-serif text-4xl md:text-5xl lg:text-6xl text-luxuryNavy leading-tight font-light">
+                        A new paradigm for <br><span class="italic font-normal text-luxuryEmerald">clinical excellence</span> in Oman.
+                    </h2>
+                    <p class="text-gray-600 font-light leading-relaxed">
+                        At Muscat Physio Care, we provide ultra-luxury, personalized physical rehabilitation and modern clinical sports therapies designed specifically to match your high lifestyle standards. 
+                    </p>
+                    <p class="text-gray-600 font-light leading-relaxed">
+                        Our world-class framework coordinates premium medical expertise with empathetic patient support systems, assuring comprehensive dynamic restoration from foundational structural recovery to elite performance optimization.
+                    </p>
+                </div>
+
+                <!-- Right Custom Integrated Brand Display -->
+                <div class="lg:col-span-7 grid grid-cols-12 gap-6 items-center reveal-element">
+                    <div class="col-span-12 md:col-span-7 space-y-4">
+                        <!-- Embedded Verified Brand Mark Container -->
+                        <div class="bg-gradient-to-br from-[#0A1128] to-[#1C2541] p-8 rounded-3xl border border-white/10 shadow-2xl flex flex-col justify-center items-center text-center group transition-transform duration-500 hover:scale-[1.02]">
+                            <div class="w-full max-w-[280px] bg-white p-4 rounded-2xl shadow-inner mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" class="w-full h-auto">
+                                    <defs>
+                                        <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#4A7A96"/>
+                                            <stop offset="100%" stop-color="#7CA3A8"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="100%" height="100%" fill="#FAF9F6"/>
+                                    <g transform="translate(40, 20)">
+                                        <path d="M190,140 C175,150 145,175 145,210 C145,245 180,270 185,310 C165,270 148,260 140,225 C132,190 155,160 175,145 Z" fill="#0A1128"/>
+                                        <circle cx="195" cy="115" r="22" fill="#0A1128"/>
+                                        <path d="M255,85 C240,115 190,195 190,265 C190,325 210,365 215,395 C190,345 170,295 170,245 C170,175 220,115 245,85 Z" fill="url(#leafGrad)"/>
+                                        <path d="M193,255 C210,245 235,240 250,250 C230,255 210,260 195,268 Z" fill="url(#leafGrad)"/>
+                                        <path d="M195,280 C215,268 245,265 260,278 C238,282 215,285 200,295 Z" fill="url(#leafGrad)"/>
+                                        <path d="M200,305 C222,292 252,290 268,305 C244,308 220,312 205,322 Z" fill="url(#leafGrad)"/>
+                                        <path d="M205,330 C228,315 258,315 272,332 C248,333 224,338 210,348 Z" fill="url(#leafGrad)"/>
+                                        <path d="M210,355 C232,340 262,340 275,358 C251,358 228,362 215,372 Z" fill="url(#leafGrad)"/>
+                                        <text x="310" y="205" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="76" fill="#0A1128" letter-spacing="-1">Muscat</text>
+                                        <text x="310" y="285" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="76" fill="#0A1128" letter-spacing="-1">Physio Care</text>
+                                        <text x="315" y="340" font-family="'Plus Jakarta Sans', sans-serif" font-weight="400" font-size="26" fill="#4A7A96" letter-spacing="4">MOVEMENT • RECOVERY • PERFORMANCE</text>
+                                    </g>
+                                </svg>
+                            </div>
+                            <h4 class="font-serif text-lg text-luxuryGold font-medium tracking-wide">Official Clinical Identity</h4>
+                            <p class="text-xs text-gray-400 font-light max-w-xs mt-1">Muscat Physio Care Certified Brand Mark & Corporate System Integrity Alignment.</p>
+                        </div>
+                    </div>
+                    <div class="col-span-12 md:col-span-5">
+                        <div class="rounded-3xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition-transform duration-500">
+                            <img src="https://images.unsplash.com/photo-1560756211-1438a70689ef?auto=format&fit=crop&q=80&w=800" alt="Exclusive Facility" class="w-full object-cover h-96">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Treatments Grid Section -->
+    <section id="treatments" class="py-24 lg:py-32 bg-[#F4F3EF] relative">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-20 space-y-4">
+                <span class="text-xs font-bold tracking-[0.25em] text-luxuryEmerald uppercase">Specialized Formulations</span>
+                <h2 class="font-serif text-4xl md:text-5xl text-luxuryNavy">Comprehensive Clinical Protocols</h2>
+                <div class="w-12 h-[2px] bg-luxuryGold mx-auto mt-2"></div>
+            </div>
+
+            <!-- Treatment Cards Grid Matrix with 3D Interaction Wrapper -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 tilt-card-container">
+                <!-- 1 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-hand-holding-medical text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Physiotherapy</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Targeted biomechanical interventions to alleviate chronic pain pathways and restore functional mobility.</p>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-person-running text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Sports Injury Rehab</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Elite conditioning and specific targeted therapies ensuring high-performance athletes return stronger.</p>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-bone text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Back Pain Treatment</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Decompression exercises, posture engineering, and core stabilization routines for structural relief.</p>
+                    </div>
+                </div>
+                <!-- 4 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-child text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Neck Pain Therapy</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Ergonomic structural adjustments coupled with manual mobilization of cervical muscular networks.</p>
+                    </div>
+                </div>
+                <!-- 5 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-link text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Joint Pain Control</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Minimizing deep joint stress using revolutionary load distribution protocols and mobility exercises.</p>
+                    </div>
+                </div>
+                <!-- 6 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-crutches text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Post Surgery Rehab</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Safe, carefully monitored, custom recovery stages tracking toward full anatomical utility.</p>
+                    </div>
+                </div>
+                <!-- 7 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-hands text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Manual Therapy</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Hands-on manipulations targeting restricted connective layers to normalize mechanical balance.</p>
+                    </div>
+                </div>
+                <!-- 8 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-needle text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Dry Needling</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Neuromuscular trigger point management targeting acute tension areas for immediate cellular release.</p>
+                    </div>
+                </div>
+                <!-- 9 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-brain text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Neurological Rehab</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Neuroplasticity enhancement designed to reconstruct complex neuromotor coordination tracks.</p>
+                    </div>
+                </div>
+                <!-- 10 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-heart-pulse text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Stroke Rehabilitation</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Compassionate step-by-step restoration structures focused on recovering movement autonomy.</p>
+                    </div>
+                </div>
+                <!-- 11 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-scale-balanced text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Balance Therapy</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Vestibular retraining regimens improving spatial stability and preventing common physical falls.</p>
+                    </div>
+                </div>
+                <!-- 12 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-person-cane text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Elderly Rehabilitation</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Gentle, safe physical practices maintaining foundational health, bone density, and independence.</p>
+                    </div>
+                </div>
+                <!-- 13 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-person-dress text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Women's Health</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Specialized clinical support targeting pelvic stabilization and localized musculoskeletal comfort.</p>
+                    </div>
+                </div>
+                <!-- 14 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-baby text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Pediatric Physio</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Nurturing developmental physical support to guide optimal early growth milestones safely.</p>
+                    </div>
+                </div>
+                <!-- 15 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-stomach text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Digestive & Constipation</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Non-invasive specialized core manual therapy boosting natural internal abdominal motility patterns.</p>
+                    </div>
+                </div>
+                <!-- 16 -->
+                <div class="tilt-card-inner glass-card-light p-8 rounded-2xl flex flex-col justify-between group hover:bg-luxuryNavy transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-luxuryEmerald/10 flex items-center justify-center text-luxuryEmerald mb-6 group-hover:bg-white/10 group-hover:text-luxuryGold">
+                            <i class="fa-solid fa-sliders text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-luxuryNavy group-hover:text-white mb-2">Bespoke Recovery</h3>
+                        <p class="text-sm text-gray-600 group-hover:text-gray-300 font-light">Integrated multidimensional treatment structures tailored entirely around your lifestyle goals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-24 bg-luxuryNavy text-white relative">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-16 items-center">
+                <div class="lg:col-span-4 space-y-4 reveal-element">
+                    <span class="text-xs font-bold tracking-[0.25em] text-luxuryGold uppercase">Quality Metrics</span>
+                    <h2 class="font-serif text-4xl lg:text-5xl font-light">Architected for <span class="italic font-normal text-luxuryGold">Exceptional</span> Performance</h2>
+                    <p class="text-gray-400 font-light leading-relaxed text-sm">We provide clinical workflows optimized for comfort, execution efficiency, and long-lasting kinetic results.</p>
+                </div>
+                <div class="lg:col-span-8 grid sm:grid-cols-2 gap-6 reveal-element">
+                    <div class="glass-card p-6 rounded-2xl flex gap-4">
+                        <div class="text-luxuryGold text-2xl"><i class="fa-solid fa-user-doctor"></i></div>
+                        <div>
+                            <h4 class="font-serif text-lg text-white mb-1">Expert Therapists</h4>
+                            <p class="text-xs text-gray-400 font-light">Internationally certified, multi-lingual clinical clinicians prioritizing evidence-driven therapies.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex gap-4">
+                        <div class="text-luxuryGold text-2xl"><i class="fa-solid fa-microscope"></i></div>
+                        <div>
+                            <h4 class="font-serif text-lg text-white mb-1">Modern Equipment</h4>
+                            <p class="text-xs text-gray-400 font-light">Advanced bio-feedback systems, shockwave tools, and premium private rehabilitation machinery suites.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex gap-4">
+                        <div class="text-luxuryGold text-2xl"><i class="fa-solid fa-file-medical"></i></div>
+                        <div>
+                            <h4 class="font-serif text-lg text-white mb-1">Evidence-Based Treatment</h4>
+                            <p class="text-xs text-gray-400 font-light">Protocols validated directly via high-end continuous international global medical analytics frameworks.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex gap-4">
+                        <div class="text-luxuryGold text-2xl"><i class="fa-solid fa-spa"></i></div>
+                        <div>
+                            <h4 class="font-serif text-lg text-white mb-1">Comfortable Environment</h4>
+                            <p class="text-xs text-gray-400 font-light">Private multi-room clinical sanctuaries planned for complete psychological relaxation and calm focus.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Treatment Process -->
+    <section id="process" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-2">
+                <span class="text-xs font-bold tracking-[0.25em] text-luxuryEmerald uppercase">The Patient Journey</span>
+                <h2 class="font-serif text-4xl text-luxuryNavy">A Unified Scientific Path</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-5 gap-8 relative reveal-element">
+                <!-- Step 1 -->
+                <div class="text-center relative space-y-4 group">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-luxuryNavy text-white flex items-center justify-center text-xl font-bold relative z-10 group-hover:bg-luxuryEmerald transition-colors shadow-lg">01</div>
+                    <h4 class="font-serif text-lg font-bold">Consultation</h4>
+                    <p class="text-xs text-gray-500 font-light px-4">Deep contextual mapping of symptoms and lifestyle patterns.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="text-center relative space-y-4 group">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-luxuryNavy text-white flex items-center justify-center text-xl font-bold relative z-10 group-hover:bg-luxuryEmerald transition-colors shadow-lg">02</div>
+                    <h4 class="font-serif text-lg font-bold">Assessment</h4>
+                    <p class="text-xs text-gray-500 font-light px-4">Detailed biological, motion, and muscular pathway analysis.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="text-center relative space-y-4 group">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-luxuryNavy text-white flex items-center justify-center text-xl font-bold relative z-10 group-hover:bg-luxuryEmerald transition-colors shadow-lg">03</div>
+                    <h4 class="font-serif text-lg font-bold">Diagnosis</h4>
+                    <p class="text-xs text-gray-500 font-light px-4">Pinpoint identification of root structural irregularities.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="text-center relative space-y-4 group">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-luxuryNavy text-white flex items-center justify-center text-xl font-bold relative z-10 group-hover:bg-luxuryEmerald transition-colors shadow-lg">04</div>
+                    <h4 class="font-serif text-lg font-bold">Bespoke Plan</h4>
+                    <p class="text-xs text-gray-500 font-light px-4">Precision clinical exercise architectures matched to your pace.</p>
+                </div>
+                <!-- Step 5 -->
+                <div class="text-center relative space-y-4 group">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-luxuryEmerald text-white flex items-center justify-center text-xl font-bold relative z-10 shadow-lg">05</div>
+                    <h4 class="font-serif text-lg font-bold text-luxuryEmerald">Recovery</h4>
+                    <p class="text-xs text-gray-500 font-light px-4">Sustainable metabolic tracking ensuring complete athletic returns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Statistics Section -->
+    <section class="py-20 bg-gradient-to-br from-luxuryNavy to-luxuryBlue text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8 grid grid-cols-3 text-center gap-4">
+            <div>
+                <span class="block font-serif text-4xl md:text-6xl text-luxuryGold font-bold" id="stat1">10000</span>
+                <span class="text-xs md:text-sm text-gray-400 uppercase tracking-widest block mt-2">Patients Treated</span>
+            </div>
+            <div>
+                <span class="block font-serif text-4xl md:text-6xl text-luxuryGold font-bold" id="stat2">15</span>
+                <span class="text-xs md:text-sm text-gray-400 uppercase tracking-widest block mt-2">Years Experience</span>
+            </div>
+            <div>
+                <span class="block font-serif text-4xl md:text-6xl text-luxuryGold font-bold" id="stat3">98</span>
+                <span class="text-xs md:text-sm text-gray-400 uppercase tracking-widest block mt-2">Satisfaction %</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialists Section - Re-engineered to a Beautiful Animated Slider Shape -->
+    <section id="specialists" class="py-24 bg-[#FAF9F6] overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8 relative">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12">
+                <div class="space-y-2">
+                    <span class="text-xs font-bold tracking-[0.25em] text-luxuryEmerald uppercase">Elite Physicians</span>
+                    <h2 class="font-serif text-4xl text-luxuryNavy">Clinical Specialists Portfolio</h2>
+                </div>
+                <!-- Slider Nav Controls -->
+                <div class="flex gap-3 mt-6 md:mt-0">
+                    <button onclick="scrollSpecialists('left')" class="w-12 h-12 rounded-full bg-white border border-gray-200 text-luxuryNavy hover:bg-luxuryNavy hover:text-white transition-all flex items-center justify-center shadow-sm" aria-label="Slide Left">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button onclick="scrollSpecialists('right')" class="w-12 h-12 rounded-full bg-white border border-gray-200 text-luxuryNavy hover:bg-luxuryNavy hover:text-white transition-all flex items-center justify-center shadow-sm" aria-label="Slide Right">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Horizontal Animated Scroll Slider Track -->
+            <div id="specialists-track" class="flex gap-8 overflow-x-auto snap-x no-scrollbar pb-6 scroll-smooth">
+                <!-- Specialist Card 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group min-w-[310px] md:min-w-[380px] snap-start flex-shrink-0">
+                    <div class="h-80 bg-gray-200 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=800" alt="Dr. Amara Al-Said" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute bottom-4 left-4 bg-luxuryNavy/80 backdrop-blur-md px-4 py-1.5 rounded-full text-xs text-luxuryGold tracking-wide">Chief Officer</div>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <h3 class="font-serif text-2xl text-luxuryNavy">Dr. Amara Al-Said, PhD</h3>
+                        <p class="text-xs font-semibold text-luxuryEmerald tracking-wider uppercase">Senior Neuro-Muscular Consultant</p>
+                        <p class="text-xs text-gray-500 font-light">14+ years specializing in post-surgical sports medicine integration within the fitness sector.</p>
+                    </div>
+                </div>
+                
+                <!-- Specialist Card 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group min-w-[310px] md:min-w-[380px] snap-start flex-shrink-0">
+                    <div class="h-80 bg-gray-200 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80&w=800" alt="Dr. Marcus Vance" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute bottom-4 left-4 bg-luxuryNavy/80 backdrop-blur-md px-4 py-1.5 rounded-full text-xs text-luxuryGold tracking-wide">Sports Medicine Lead</div>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <h3 class="font-serif text-2xl text-luxuryNavy">Dr. Marcus Vance, PT</h3>
+                        <p class="text-xs font-semibold text-luxuryEmerald tracking-wider uppercase">Elite Athletic Rehabilitation Expert</p>
+                        <p class="text-xs text-gray-500 font-light">Trusted physical health advisor to high-performance track professionals and competitive sports networks.</p>
+                    </div>
+                </div>
+
+                <!-- Specialist Card 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group min-w-[310px] md:min-w-[380px] snap-start flex-shrink-0">
+                    <div class="h-80 bg-gray-200 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1594824813573-246434e3b96f?auto=format&fit=crop&q=80&w=800" alt="Dr. Layla Al-Balushi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute bottom-4 left-4 bg-luxuryNavy/80 backdrop-blur-md px-4 py-1.5 rounded-full text-xs text-luxuryGold tracking-wide">Orthopedic Expert</div>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <h3 class="font-serif text-2xl text-luxuryNavy">Dr. Layla Al-Balushi, DPT</h3>
+                        <p class="text-xs font-semibold text-luxuryEmerald tracking-wider uppercase">Pelvic Floor & Women's Health Specialist</p>
+                        <p class="text-xs text-gray-500 font-light">Renowned specialist in structural core bio-dynamics and complex localized maternal mobility recovery tracks.</p>
+                    </div>
+                </div>
+
+                <!-- Specialist Card 4 (Advanced Lab Context Addition) -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group min-w-[310px] md:min-w-[380px] snap-start flex-shrink-0">
+                    <div class="h-80 bg-gray-200 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1579684389782-64d84b5e901a?auto=format&fit=crop&q=80&w=800" alt="Clinical Research Lab" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute bottom-4 left-4 bg-luxuryEmerald/90 backdrop-blur-md px-4 py-1.5 rounded-full text-xs text-white tracking-wide">Diagnostics Lab</div>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <h3 class="font-serif text-2xl text-luxuryNavy">Bio-Mechanical Lab Unit</h3>
+                        <p class="text-xs font-semibold text-luxuryGold tracking-wider uppercase">Motion Analytics & Testing Center</p>
+                        <p class="text-xs text-gray-500 font-light">Equipped with ultra-modern tracking architecture supporting precise data validation pipelines.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Clinical Gallery Placeholder Section -->
+    <section class="py-12 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="flex space-x-4 overflow-x-auto no-scrollbar py-4">
+                <div class="flex-none w-80 h-60 rounded-2xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover opacity-90 hover:opacity-100 transition-opacity">
+                </div>
+                <div class="flex-none w-80 h-60 rounded-2xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover opacity-90 hover:opacity-100 transition-opacity">
+                </div>
+                <div class="flex-none w-80 h-60 rounded-2xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover opacity-90 hover:opacity-100 transition-opacity">
+                </div>
+                <div class="flex-none w-80 h-60 rounded-2xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1579684389782-64d84b5e901a?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover opacity-90 hover:opacity-100 transition-opacity">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Testimonials -->
+    <section class="py-24 bg-luxuryNavy text-white relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-6 text-center space-y-8 relative z-10">
+            <div class="text-luxuryGold text-4xl"><i class="fa-solid fa-quote-right"></i></div>
+            <div id="testimonial-container" class="min-h-[160px] flex items-center justify-center">
+                <p id="testimonial-text" class="font-serif text-2xl md:text-3xl italic font-light tracking-wide max-w-3xl leading-relaxed transition-opacity duration-500 opacity-100">
+                    "The diagnostic accuracy combined with the ultra-private, modern treatment layout completely transformed my physical trajectory. I returned to full athletic agility faster than my surgical consultants predicted."
+                </p>
+            </div>
+            <div>
+                <h5 id="testimonial-author" class="font-semibold tracking-widest text-sm text-luxuryGold uppercase transition-opacity duration-500 opacity-100">Tariq Al-Asfari</h5>
+                <p id="testimonial-meta" class="text-xs text-gray-400 mt-1 transition-opacity duration-500 opacity-100">Executive Director, Sports Performance Enthusiast</p>
+            </div>
+            
+            <div class="flex justify-center gap-4 pt-4">
+                <button onclick="prevTestimonial()" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-xs hover:bg-white/10" aria-label="Previous Testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+                <button onclick="nextTestimonial()" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-xs hover:bg-white/10" aria-label="Next Testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After Static Simulation Placeholder -->
+    <section class="py-16 bg-[#F4F3EF] border-y border-gray-200">
+        <div class="max-w-4xl mx-auto px-4 text-center space-y-4">
+            <span class="text-xs font-bold tracking-widest text-luxuryEmerald uppercase block">Clinical Tracking Metric</span>
+            <h3 class="font-serif text-2xl text-luxuryNavy">Measurable Biomechanical Transformations</h3>
+            <div class="grid sm:grid-cols-2 gap-4 pt-4">
+                <div class="p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+                    <span class="text-xs font-semibold text-red-600 block uppercase tracking-wider mb-2">Initial Mobility Matrix</span>
+                    <p class="font-serif text-3xl font-bold text-luxuryNavy">35° <span class="text-sm font-sans font-light text-gray-500">Cervical Arc Limit</span></p>
+                </div>
+                <div class="p-6 bg-white rounded-2xl shadow-sm border border-luxuryEmerald/20">
+                    <span class="text-xs font-semibold text-luxuryEmerald block uppercase tracking-wider mb-2">Post 4-Week Framework</span>
+                    <p class="font-serif text-3xl font-bold text-luxuryEmerald">88° <span class="text-sm font-sans font-light text-gray-500">Full Structural Release</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accordion FAQ Section -->
+    <section id="faq" class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16 space-y-2">
+                <span class="text-xs font-bold tracking-[0.25em] text-luxuryEmerald uppercase">Information Framework</span>
+                <h2 class="font-serif text-4xl text-luxuryNavy">Frequently Answered Queries</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Question 1 -->
+                <div class="border-b border-gray-200 pb-4">
+                    <button class="w-full flex justify-between items-center text-left py-3 font-serif text-xl text-luxuryNavy focus:outline-none" onclick="toggleFaq(0)">
+                        <span>Do I require a formal medical referral to begin therapy?</span>
+                        <i class="fa-solid fa-plus text-xs text-luxuryEmerald transition-transform" id="faq-icon-0"></i>
+                    </button>
+                    <div class="hidden mt-2 text-sm text-gray-600 font-light leading-relaxed transition-all" id="faq-ans-0">
+                        No structural referral is mandated. Our resident consultants provide total specialized onboarding diagnoses immediately prior to prescribing individual therapeutic paths.
+                    </div>
+                </div>
+                <!-- Question 2 -->
+                <div class="border-b border-gray-200 pb-4">
+                    <button class="w-full flex justify-between items-center text-left py-3 font-serif text-xl text-luxuryNavy focus:outline-none" onclick="toggleFaq(1)">
+                        <span>How long is an executive rehabilitation clinical iteration?</span>
+                        <i class="fa-solid fa-plus text-xs text-luxuryEmerald transition-transform" id="faq-icon-1"></i>
+                    </button>
+                    <div class="hidden mt-2 text-sm text-gray-600 font-light leading-relaxed transition-all" id="faq-ans-1">
+                        Initial baseline deep reviews span approximately 60 minutes. Successive focused clinical intervention sessions run between 45 to 60 minutes based on complexity.
+                    </div>
+                </div>
+                <!-- Question 3 -->
+                <div class="border-b border-gray-200 pb-4">
+                    <button class="w-full flex justify-between items-center text-left py-3 font-serif text-xl text-luxuryNavy focus:outline-none" onclick="toggleFaq(2)">
+                        <span>Are the programs accepted by premium private health providers?</span>
+                        <i class="fa-solid fa-plus text-xs text-luxuryEmerald transition-transform" id="faq-icon-2"></i>
+                    </button>
+                    <div class="hidden mt-2 text-sm text-gray-600 font-light leading-relaxed transition-all" id="faq-ans-2">
+                        Yes, our administrative systems provide itemized medical structural invoicing compatible with leading global corporate premium health claims operations.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment & Booking Form Grid Section -->
+    <section id="appointment" class="py-24 bg-[#F4F3EF] relative">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="bg-luxuryNavy rounded-3xl overflow-hidden shadow-2xl grid lg:grid-cols-12">
+                <!-- Left Details -->
+                <div class="p-8 lg:p-16 lg:col-span-5 bg-gradient-to-br from-luxuryNavy to-luxuryBlue text-white space-y-8 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <span class="text-xs font-bold tracking-widest text-luxuryGold uppercase block">Exclusivity Assured</span>
+                        <h3 class="font-serif text-4xl lg:text-5xl font-light">Secure Your Treatment Pathway</h3>
+                        <p class="text-gray-400 font-light text-sm leading-relaxed">Fill out our clinical entry register. A dedicated administrative care coordinator will establish contact inside 2 business hours.</p>
+                    </div>
+                    
+                    <div class="space-y-4 text-xs text-gray-300 font-mono tracking-wide">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-luxuryGold"></i><span>+968 7644 0831</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-luxuryGold"></i><span>concierge@muscatphysio.demo</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-location-dot text-luxuryGold"></i><span>Muscat, Sultanate of Oman</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Form System -->
+                <form class="p-8 lg:p-16 lg:col-span-7 bg-white space-y-6" id="demo-booking-form" onsubmit="handleFormSubmit(event)">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-wider text-luxuryNavy">Full Legal Name</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-luxuryEmerald text-sm font-light bg-[#FAF9F6]">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-wider text-luxuryNavy">Contact Phone</label>
+                            <input type="tel" required class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-luxuryEmerald text-sm font-light bg-[#FAF9F6]">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-wider text-luxuryNavy">Email Address</label>
+                            <input type="email" required class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-luxuryEmerald text-sm font-light bg-[#FAF9F6]">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-wider text-luxuryNavy">Therapy Paradigm Selection</label>
+                            <select class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-luxuryEmerald text-sm font-light bg-[#FAF9F6]">
+                                <option>Physiotherapy Consultation</option>
+                                <option>Sports Injury Rehabilitation</option>
+                                <option>Back & Spine Treatment</option>
+                                <option>Manual Therapy System</option>
+                                <option>Other Specialized Program</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-luxuryNavy">Preferred Appointment Date</label>
+                        <input type="date" required class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-luxuryEmerald text-sm font-light bg-[#FAF9F6]">
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-luxuryNavy">Clinical Symptoms Note (Optional)</label>
+                        <textarea rows="3" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-luxuryEmerald text-sm font-light bg-[#FAF9F6]"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-luxuryNavy text-white py-4 rounded-xl font-bold uppercase tracking-widest text-xs hover:bg-luxuryEmerald transition-colors shadow-lg">Submit Secure Care Request</button>
+                    <p id="form-success-msg" class="hidden text-xs font-semibold text-luxuryEmerald text-center mt-2 animate-pulse">✓ Demonstration Form Sent Successfully (Mock Environment)</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map & Contact Core Locations -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-4 space-y-4">
+                <h4 class="font-serif text-3xl text-luxuryNavy">The Clinic Environment</h4>
+                <p class="text-sm text-gray-500 font-light leading-relaxed">Located securely within the heart of Muscat. Accessible private secure underground drop-off gates are provided for low-profile patient transits.</p>
+                <div class="pt-2 text-xs font-mono text-gray-600 space-y-1">
+                    <p>Sultanate of Oman, Muscat Government Quarter Zone</p>
+                    <p>Open Daily: 08:00 AM – 09:00 PM</p>
+                </div>
+            </div>
+            <!-- Mock Elegant Map Canvas -->
+            <div class="lg:col-span-8 h-64 bg-[#E5E4E2] rounded-3xl relative overflow-hidden flex items-center justify-center border border-gray-200">
+                <div class="absolute inset-0 bg-cover bg-center mix-blend-luminosity opacity-60" style="background-image: url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=1000');"></div>
+                <div class="relative bg-luxuryNavy text-white px-6 py-3 rounded-full text-xs font-semibold shadow-2xl tracking-widest flex items-center gap-2">
+                    <i class="fa-solid fa-location-crosshairs text-luxuryGold"></i> MUSCAT PHYSIO CARE CENTER
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Footer Interface -->
+    <footer class="bg-luxuryNavy text-white pt-20 pb-12 border-t border-white/10 relative">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8 grid md:grid-cols-4 gap-12 text-sm font-light">
+            <div class="space-y-4">
+                <p class="font-serif text-2xl tracking-widest font-bold">MUSCAT CARE</p>
+                <p class="text-xs text-gray-400 leading-relaxed">Reconstructing structural kinetic balance with premium international scientific execution frameworks.</p>
+            </div>
+            <div class="space-y-3">
+                <h6 class="font-serif text-base text-luxuryGold font-semibold uppercase tracking-wider">Quick Links</h6>
+                <ul class="space-y-2 text-xs text-gray-400">
+                    <li><a href="#home" class="hover:text-white">Home Page</a></li>
+                    <li><a href="#about" class="hover:text-white">About Matrix</a></li>
+                    <li><a href="#specialists" class="hover:text-white">Our Specialists</a></li>
+                    <li><a href="#appointment" class="hover:text-white">Book Appointment</a></li>
+                </ul>
+            </div>
+            <div class="space-y-3">
+                <h6 class="font-serif text-base text-luxuryGold font-semibold uppercase tracking-wider">Treatments</h6>
+                <ul class="space-y-2 text-xs text-gray-400">
+                    <li><a href="#treatments" class="hover:text-white">Physiotherapy</a></li>
+                    <li><a href="#treatments" class="hover:text-white">Sports Injury Rehabilitation</a></li>
+                    <li><a href="#treatments" class="hover:text-white">Back Pain Management</a></li>
+                    <li><a href="#treatments" class="hover:text-white">Neurological Recovery</a></li>
+                </ul>
+            </div>
+            <div class="space-y-3">
+                <h6 class="font-serif text-base text-luxuryGold font-semibold uppercase tracking-wider">Connect</h6>
+                <div class="flex gap-4 text-lg text-gray-400">
+                    <a href="#" class="hover:text-luxuryGold"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover:text-luxuryGold"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://wa.me/96876440831" target="_blank" class="hover:text-luxuryGold"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+                <p class="text-[11px] text-gray-500 font-mono">Direct Support:<br>+968 7644 0831</p>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 lg:px-8 mt-16 pt-8 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+            <p>&copy; 2026 Muscat Physio Care. All Premium Structural Rights Reserved.</p>
+            
+            <!-- Bottom Footer Required Presentation Badge -->
+            <div class="bg-white/5 text-luxuryGold/80 border border-luxuryGold/20 px-4 py-2 rounded-lg text-[10px] font-mono tracking-wide text-center sm:text-right">
+                Demo Website – Placeholder Branding for Presentation Only
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button UI element -->
+    <button id="back-to-top" class="fixed bottom-6 left-6 z-40 w-12 h-12 rounded-full bg-luxuryNavy border border-white/10 shadow-2xl flex items-center justify-center text-white text-xs opacity-0 hover:bg-luxuryEmerald transition-all duration-300 pointer-events-none" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Floating WhatsApp Integration Layout -->
+    <a href="https://wa.me/96876440831" target="_blank" class="fixed bottom-6 right-6 z-40 bg-[#25D366] text-white px-5 py-3 rounded-full shadow-2xl flex items-center gap-2 hover:scale-105 transition-transform font-semibold text-xs tracking-wide" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-lg"></i>
+        <span class="hidden sm:inline">Connect via WhatsApp</span>
+    </a>
+
+    <!-- Integrated Component System Operations Script Logic -->
+    <script>
+        // Page Loading Dismissal Framework
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('page-loader');
+            loader.classList.add('opacity-0');
+            setTimeout(() => { loader.style.display = 'none'; }, 700);
+            animateStatsOnDisplay();
+            initScrollAnimations();
+            init3DTiltEffect();
+        });
+
+        // Cinematic Entrance Scroll Animations setup
+        function initScrollAnimations() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            document.querySelectorAll('.reveal-element').forEach(el => observer.observe(el));
+        }
+
+        // Hardware Accelerated 3D Parallax Tilt Card engine
+        function init3DTiltEffect() {
+            const cards = document.querySelectorAll('.tilt-card-inner');
+            cards.forEach(card => {
+                card.parentElement.addEventListener('mousemove', (e) => {
+                    const rect = card.parentElement.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    
+                    const rotateX = ((y / rect.height) - 0.5) * -15; // Max 15 degree variance
+                    const rotateY = ((x / rect.width) - 0.5) * 15;
+                    
+                    card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.03)`;
+                });
+
+                card.parentElement.addEventListener('mouseleave', () => {
+                    card.style.transform = `rotateX(0deg) rotateY(0deg) scale(1)`;
+                });
+            });
+        }
+
+        // Horizontal Portfolio Slide Motion Controls
+        function scrollSpecialists(direction) {
+            const track = document.getElementById('specialists-track');
+            const scrollAmount = 400;
+            if(direction === 'left') {
+                track.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+            } else {
+                track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+            }
+        }
+
+        // Sticky Luxury Nav Animation Reactions
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            const btt = document.getElementById('back-to-top');
+            if (window.scrollY > 80) {
+                nav.classList.remove('top-8');
+                nav.classList.add('top-2');
+                btt.classList.remove('opacity-0', 'pointer-events-none');
+            } else {
+                nav.classList.remove('top-2');
+                nav.classList.add('top-8');
+                btt.classList.add('opacity-0', 'pointer-events-none');
+            }
+        });
+
+        // Click actions for Back To Top
+        document.getElementById('back-to-top').addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Mobile Responsive Toggle Menu Drawer
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const drawer = document.getElementById('mobile-drawer');
+        menuBtn.addEventListener('click', () => {
+            drawer.classList.toggle('hidden');
+        });
+        drawer.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => drawer.classList.add('hidden'));
+        });
+
+        // Ultra Luxury Hero Slider Mechanics Core Engine
+        let currentSlide = 1;
+        const totalSlides = 3;
+        
+        function updateSlideUI() {
+            document.querySelectorAll('.hero-slide').forEach((slide, idx) => {
+                if ((idx + 1) === currentSlide) {
+                    slide.classList.remove('opacity-0', 'z-0', 'scale-105');
+                    slide.classList.add('opacity-100', 'z-10', 'scale-100');
+                } else {
+                    slide.classList.remove('opacity-100', 'z-10', 'scale-100');
+                    slide.classList.add('opacity-0', 'z-0', 'scale-105');
+                }
+            });
+            // Update active state visual tracking indicator
+            for (let i = 1; i <= totalSlides; i++) {
+                const indicator = document.getElementById(`indicator-${i}`);
+                if (i === currentSlide) {
+                    indicator.classList.remove('bg-white/40');
+                    indicator.classList.add('bg-white');
+                } else {
+                    indicator.classList.remove('bg-white');
+                    indicator.classList.add('bg-white/40');
+                }
+            }
+        }
+
+        function goToSlide(slideNum) {
+            currentSlide = slideNum;
+            updateSlideUI();
+        }
+
+        // Auto Rotation Loop Initialization Setup
+        setInterval(() => {
+            currentSlide = currentSlide >= totalSlides ? 1 : currentSlide + 1;
+            updateSlideUI();
+        }, 6000);
+
+        // Accordion Toggle Functions
+        function toggleFaq(index) {
+            const el = document.getElementById(`faq-ans-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            if (el.classList.contains('hidden')) {
+                el.classList.remove('hidden');
+                icon.classList.replace('fa-plus', 'fa-minus');
+            } else {
+                el.classList.add('hidden');
+                icon.classList.replace('fa-minus', 'fa-plus');
+            }
+        }
+
+        // Testimonial Dynamic Slider State Array Memory Matrix
+        const testimonials = [
+            {
+                text: `"The diagnostic accuracy combined with the ultra-private, modern treatment layout completely transformed my physical trajectory. I returned to full athletic agility faster than my surgical consultants predicted."`,
+                author: "Tariq Al-Asfari",
+                meta: "Executive Director, Sports Performance Enthusiast"
+            },
+            {
+                text: `"An elite physical therapy ecosystem. The level of personal attention, luxury space, and clinical focus on long-term functional correction is unavailable anywhere else in Muscat."`,
+                author: "Fatma Al-Said",
+                meta: "Premium Lifestyle Consultant"
+            }
+        ];
+        let currentTestimonialIdx = 0;
+
+        function updateTestimonialUI() {
+            const txt = document.getElementById('testimonial-text');
+            const auth = document.getElementById('testimonial-author');
+            const meta = document.getElementById('testimonial-meta');
+            
+            txt.style.opacity = 0;
+            auth.style.opacity = 0;
+            meta.style.opacity = 0;
+
+            setTimeout(() => {
+                txt.innerText = testimonials[currentTestimonialIdx].text;
+                auth.innerText = testimonials[currentTestimonialIdx].author;
+                meta.innerText = testimonials[currentTestimonialIdx].meta;
+                
+                txt.style.opacity = 1;
+                auth.style.opacity = 1;
+                meta.style.opacity = 1;
+            }, 400);
+        }
+
+        function nextTestimonial() {
+            currentTestimonialIdx = (currentTestimonialIdx + 1) % testimonials.length;
+            updateTestimonialUI();
+        }
+
+        function prevTestimonial() {
+            currentTestimonialIdx = (currentTestimonialIdx - 1 + testimonials.length) % testimonials.length;
+            updateTestimonialUI();
+        }
+
+        // Form Submission Intercept Handler For Demo Simulation Environments
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const msg = document.getElementById('form-success-msg');
+            msg.classList.remove('hidden');
+            setTimeout(() => {
+                msg.classList.add('hidden');
+                document.getElementById('demo-booking-form').reset();
+            }, 4000);
+        }
+
+        // Numerical Increments Numerical Counter Action
+        function animateStatsOnDisplay() {
+            const targets = [
+                { id: 'stat1', max: 10000, append: '+' },
+                { id: 'stat2', max: 15, append: '+' },
+                { id: 'stat3', max: 98, append: '%' }
+            ];
+
+            targets.forEach(track => {
+                const element = document.getElementById(track.id);
+                let current = 0;
+                const speed = track.max / 40;
+                const counterInterval = setInterval(() => {
+                    current += speed;
+                    if (current >= track.max) {
+                        element.innerText = Math.floor(track.max) + track.append;
+                        clearInterval(counterInterval);
+                    } else {
+                        element.innerText = Math.floor(current) + track.append;
+                    }
+                }, 25);
+            });
+        }
+    </script>
+</body>
+</html>
